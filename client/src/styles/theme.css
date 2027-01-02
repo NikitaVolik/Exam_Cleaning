@@ -1,15 +1,43 @@
 /* Нейтральные дополнения. Цвета и шрифт заданы в framework.css. */
+:root {
+  --color-bg: #EEF6F8;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #EEF6F8;
+  --color-border: #CCCCCC;
+  --color-text: #222222;
+  --color-primary: #245A70;
+  --color-primary-hover: #22566b;
+  --color-danger-soft: #FFF0F4;
+  --color-accent: #B56B35;
+  --font-main: Arial, sans-serif;
+  --font-heading: var(--font-main);
+  --font-accent: var(--font-main);
+  --fs-h1: 32px;
+  --fs-h2: 28px;
+  --fs-h3: 24px;
+  --fs-body: 16px;
+  --fs-small: 14px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --container-width: 980px;
+}
+
+h1 { font-size: var(--fs-h1); color: var(--color-primary); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+input, select, textarea { font-size: var(--fs-body); }
 .page { padding-top: 24px; padding-bottom: 24px; }
-.site-header { padding: 16px 0; border-bottom: 1px solid var(--color-border); }
+.site-header { padding: 16px 0; border-bottom: 1px solid var(--color-accent); }
 a { text-decoration: underline; text-underline-offset: 3px; }
-small { font-size: var(--fs-small); }
+.field > span, .field > label, .form-error, legend, small { font-size: var(--fs-small); }
+.field, .field > label { gap: 12px; }
 .field-error { color: #b42345; }
-.btn { transition: background-color .2s, transform .2s; }
+.btn { text-decoration: none; transition: background-color .2s, transform .2s; font-size: var(--fs-body); min-height: 44px; }
 .btn:active { transform: scale(.98); }
 .notice {
   position: fixed; right: 16px; bottom: 16px; z-index: 10;
   width: min(420px, calc(100% - 32px)); padding: 16px;
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-accent); border: 1px solid var(--color-border);
   box-shadow: 0 4px 20px #0002;
 }
 .slider {
